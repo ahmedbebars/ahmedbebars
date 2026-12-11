@@ -53,12 +53,12 @@ Networks and servers first: Ubuntu, Docker, nginx, Caddy, Coolify and Traefik, C
 ## Recently pushed
 
 <!-- pushed starts -->
+- [Klipper Sync 0.2.0: check start macro parameters, retraction and pressure advance overrides](https://github.com/ahmedbebars/klipper-sync/commit/11da68ab85ff13d6041ca85798d0ea9e962c2a27) — **klipper-sync**, 11 Dec
 - [Okto 0.6: programs in several files (use and pub) (#4)](https://github.com/ahmedbebars/okto-lang/commit/ab199ea6ba4e6530794202051e8563be9cda38d2) — **okto-lang**, 15 Nov
 - [Okto 0.5: a simple web server and the html type (#3)](https://github.com/ahmedbebars/okto-lang/commit/196b59882d0186ebb4b0247ad590c8c25d3951d4) — **okto-lang**, 15 Nov
 - [Read release notes with a tested script instead of awk (#2)](https://github.com/ahmedbebars/okto-lang/commit/0388297888721da4eb7482989e833a487b12b606) — **okto-lang**, 15 Nov
 - [Check the sender and shape of playground worker messages (#1)](https://github.com/ahmedbebars/okto-lang/commit/946f492d0b49f49d590c54b53e1d3baa978ed878) — **okto-lang**, 15 Nov
 - [Okto 0.4.0: a small, strict, bilingual programming language](https://github.com/ahmedbebars/okto-lang/commit/a34050408bdba52379b7a1af79792551ffa5a85d) — **okto-lang**, 15 Nov
-- [README: two copies of the plugin block each other](https://github.com/ahmedbebars/print-memory/commit/264dfc811e941ab4923d9c8a578f857de49df3b2) — **print-memory**, 09 Nov
 <!-- pushed ends -->
 
 ---
