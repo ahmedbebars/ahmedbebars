@@ -53,12 +53,12 @@ Networks and servers first: Ubuntu, Docker, nginx, Caddy, Coolify and Traefik, C
 ## Recently pushed
 
 <!-- pushed starts -->
+- [Amazon Orders Connector 19.0.1.4.0: Amazon returns with their reason, back in stock with one click](https://github.com/ahmedbebars/octopus-seller-odoo/commit/5ade60be4e0601e19ad0cfff5227ba5ffe213103) — **octopus-seller-odoo**, 28 Dec
+- [Amazon Orders Connector 19.0.1.3.0: goods at Amazon (FBA) in a warehouse of their own](https://github.com/ahmedbebars/octopus-seller-odoo/commit/22cf28e5d7fb52264f029d3a80ce2a1f218e3fdb) — **octopus-seller-odoo**, 28 Dec
+- [Amazon Orders Connector 19.0.1.2.1: a summary with the words sellers search for](https://github.com/ahmedbebars/octopus-seller-odoo/commit/b23f8816811e868aa62b1acbb16146dea3567f55) — **octopus-seller-odoo**, 28 Dec
+- [Amazon Orders Connector for Odoo 19 (19.0.1.2.0)](https://github.com/ahmedbebars/octopus-seller-odoo/commit/7bf644bc94aedd02cd2a408a5052a192db70a05d) — **octopus-seller-odoo**, 28 Dec
 - [Klipper Sync 0.2.0: check start macro parameters, retraction and pressure advance overrides](https://github.com/ahmedbebars/klipper-sync/commit/11da68ab85ff13d6041ca85798d0ea9e962c2a27) — **klipper-sync**, 11 Dec
 - [Okto 0.6: programs in several files (use and pub) (#4)](https://github.com/ahmedbebars/okto-lang/commit/ab199ea6ba4e6530794202051e8563be9cda38d2) — **okto-lang**, 15 Nov
-- [Okto 0.5: a simple web server and the html type (#3)](https://github.com/ahmedbebars/okto-lang/commit/196b59882d0186ebb4b0247ad590c8c25d3951d4) — **okto-lang**, 15 Nov
-- [Read release notes with a tested script instead of awk (#2)](https://github.com/ahmedbebars/okto-lang/commit/0388297888721da4eb7482989e833a487b12b606) — **okto-lang**, 15 Nov
-- [Check the sender and shape of playground worker messages (#1)](https://github.com/ahmedbebars/okto-lang/commit/946f492d0b49f49d590c54b53e1d3baa978ed878) — **okto-lang**, 15 Nov
-- [Okto 0.4.0: a small, strict, bilingual programming language](https://github.com/ahmedbebars/okto-lang/commit/a34050408bdba52379b7a1af79792551ffa5a85d) — **okto-lang**, 15 Nov
 <!-- pushed ends -->
 
 ---
